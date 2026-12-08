@@ -1,0 +1,39 @@
+project:
+  seed: 42
+  device: auto
+
+data:
+  stock_code: sh.601857
+  start_date: "2000-01-01"
+  end_date: null
+  adjust_flag: "1"
+  window_size: 30
+  train_ratio: 0.70
+  val_ratio: 0.15
+  raw_path: data/raw/sh601857_daily_hfq.csv
+  samples_path: data/processed/all_samples.csv
+  train_path: data/processed/train.feather
+  val_path: data/processed/val.feather
+  test_path: data/processed/test.feather
+  scaler_path: artifacts/feature_scaler.joblib
+  metadata_path: artifacts/dataset_metadata.json
+
+model:
+  d_model: 64
+  nhead: 4
+  num_layers: 2
+  dim_feedforward: 128
+  dropout: 0.15
+
+training:
+  batch_size: 64
+  epochs: 80
+  learning_rate: 0.0005
+  weight_decay: 0.0001
+  patience: 12
+  gradient_clip: 1.0
+
+stability:
+  trials: 5
+  epochs: 30
+

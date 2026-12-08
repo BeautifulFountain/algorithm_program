@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.zip
+2609028108_2609028110/
+_final_zip_stage/
+_clean_zip_stage/
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.feather
+artifacts/*.joblib
+checkpoints/*.pt
+results/*.csv
+results/*.json
+results/figures/*.png
+
